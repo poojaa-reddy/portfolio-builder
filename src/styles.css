@@ -1,0 +1,15 @@
+.app-container {
+  display: flex;
+  padding: 20px;
+}
+
+.left-pane, .right-pane {
+  flex: 1;
+  padding: 20px;
+}
+
+.preview {
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: #fff;
+}
