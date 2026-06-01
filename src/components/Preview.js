@@ -1,7 +1,5 @@
 import React from 'react';
 import TemplateOne from '../templates/TemplateOne';
-
-
 export default function Preview({ formData, selectedTemplate }) {
   const renderTemplate = () => {
     switch (selectedTemplate) {
