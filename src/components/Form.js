@@ -1,30 +1,4 @@
-// import React from 'react';
 
-// export default function Form({ formData, setFormData }) {
-//   const handleChange = (e) => {
-//     const { name, value } = e.target;
-//     setFormData(prev => ({ ...prev, [name]: value }));
-//   };
-
-//   return (
-//     <form>
-//       <input name="name" value={formData.name} onChange={handleChange} placeholder="Your Name" />
-//       <input name="phone" value={formData.role} onChange={handleChange} placeholder="Your Phone" />
-//       <input
-//   type="text"
-//   name="photo"
-//   value={formData.photo}
-//   onChange={handleChange}
-//   placeholder="Paste image URL"
-// />
-//       <textarea name="about" value={formData.about} onChange={handleChange} placeholder="About You" />
-//       <input name="skills" value={formData.skills} onChange={handleChange} placeholder="Skills (comma-separated)" />
-//       <textarea name="projects" value={formData.projects} onChange={handleChange} placeholder="Projects or GitHub links" />
-//       <input name="social" value={formData.social} onChange={handleChange} placeholder="Social Links" />
-//       <input name="email" value={formData.email} onChange={handleChange} placeholder="Email" />
-//     </form>
-//   );
-// }
 import React from 'react';
 
 const Form = ({ formData, setFormData }) => {
